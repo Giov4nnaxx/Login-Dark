@@ -1,0 +1,11 @@
+:root{
+    --primary-color: #120027;
+    --secondary-color: #4a0075;
+    --text-color: #ffffff;
+    --button-color: #000000;
+    --border-radius: 10px;
+    --gap-size: 20px;
+    --padding-card: 100px;
+    --hoover-bg-color: #dcadf7;
+    --hoover-animation-duration: 0.3s;
+}
